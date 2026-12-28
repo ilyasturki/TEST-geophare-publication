@@ -1,0 +1,6 @@
+title: TEST publication
+description: Site d'essai, entreprise inventée. Rien n'est vendu ici.
+theme: minima
+lang: fr
+plugins:
+  - jekyll-seo-tag
